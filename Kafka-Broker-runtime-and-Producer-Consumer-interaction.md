@@ -1,0 +1,30 @@
+# The deployed Kafka broker run time including zooker and Kafka components. 
+Here is the yml:
+~~~~
+version: '2'
+
+services:
+
+  zookeeper:
+    image: wurstmeister/zookeeper:3.4.6
+    expose:
+    - "2181"
+
+  kafka:
+    image: wurstmeister/kafka:2.11-2.0.0
+    depends_on:
+    - zookeeper
+    ports:
+    - "9092:9092"
+    environment:
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+~~~~
+
+After deploy, we will have a basic kafka broker runtime like this:
+![](https://github.com/johnwang7273/Demo/blob/master/Comonent.png)
+
+## The publisher and consume connected!
+After kafka admin create topics and set ACLs, publicher/consumer then stream data to the deployed kafka topic. Kafka will broker/manage the topic messages later on
+![](https://github.com/johnwang7273/Demo/blob/master/sequence.png)

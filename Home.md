@@ -33,7 +33,7 @@ Note: for simplicity, here used Kafka node directly to mimic a publisher
 ~~~~
 ![kafaka-zooker-up.png](https://github.com/johnwang7273/Demo/blob/master/topic-producer.png)
 
-## Consumer messages
+## Consume messages
 Note: for simplicity, here used Kafka node directly to mimic a Consumer
 Start a new shell.
 ~~~~

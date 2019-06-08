@@ -3,6 +3,17 @@ Run command "docker-compose up" with provided docker-compose.yml
 You should see screen:
 ![kafaka-zooker-up.png](https://github.com/johnwang7273/Demo/blob/master/kafaka-zooker-up.png)
 
+# examine the docker contains
+~~~~
+$ docker ps -a
+CONTAINER ID        IMAGE                           COMMAND                  CREATED             STATUS
+             PORTS                                  NAMES
+4e2ca285ad61        wurstmeister/kafka:2.11-2.0.0   "start-kafka.sh"         42 minutes ago      Up 42 minutes
+             0.0.0.0:9092->9092/tcp                 rbc_kafka_1
+fdd83d20f5f3        wurstmeister/zookeeper:3.4.6    "/bin/sh -c '/usr/sb…"   42 minutes ago      Up 42 minutes
+             22/tcp, 2181/tcp, 2888/tcp, 3888/tcp   rbc_zookeeper_1
+~~~~
+Notice kafka container id is 4e2ca285ad61        
 
 ## Create a topic
 ~~~~

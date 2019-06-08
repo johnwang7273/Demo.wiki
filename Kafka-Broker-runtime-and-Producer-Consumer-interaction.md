@@ -28,3 +28,11 @@ After deploy, we will have a basic kafka broker runtime like this:
 ## The publisher and consume connected!
 After kafka admin create topics and set ACLs, publicher/consumer then stream data to the deployed kafka topic. Kafka will broker/manage the topic messages later on
 ![](https://github.com/johnwang7273/Demo/blob/master/sequence.png)
+
+## where producer/consumer can be
+In this deployment, it opens possibility to adapts any producer/consumers. 
+- Reside in Docker container
+- Reside in host directly
+- Reside out of host
+
+![](https://github.com/johnwang7273/Demo/blob/master/kafkaclients%20.png)

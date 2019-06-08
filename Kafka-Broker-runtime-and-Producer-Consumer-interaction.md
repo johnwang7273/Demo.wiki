@@ -29,12 +29,12 @@ services:
 After deploy, we will have a basic kafka broker runtime like this:
 
 ### **Note:** 
-To simple the data flow demo, i just run the consumer/producer process inside the kafka container. Actually, the producer and consumer can be anywhere, can be sit in completely different network. See bleow section [where the producer consumer can be](#where-producer-consumer-can-be)
+To simple the data flow demo, i just run the consumer/producer process inside the kafka container. Actually, the producer and consumer can be anywhere, can be sit in completely different network. See beleow section [where the producer consumer can be](#where-producer-consumer-can-be)
 
 ![](https://github.com/johnwang7273/Demo/blob/master/Comonent.png)
 
-## Let the publisher and consume connect
-After kafka admin create topics and set ACLs, publicher/consumer then stream data to the deployed kafka topic. Kafka will broker/manage the topic messages later on
+## Let the publisher and consume connect (simplified)
+After kafka admin create topics and set ACLs, publisher/consumer then stream data to the deployed kafka topic. Kafka will broker/manage the topic messages later on
 ![](https://github.com/johnwang7273/Demo/blob/master/sequence.png)
 
 

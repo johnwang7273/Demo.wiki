@@ -1,3 +1,7 @@
+<a href="https://github.com/johnwang7273/Demo/wiki">Kafka deplyed in Docker - message flowed from producer to consumer!</a><br/>
+<a href="https://github.com/johnwang7273/Demo/wiki/Kafka-Broker-runtime-and-Producer-Consumer-interaction">Kafka Broker runtime and Producer Consumer interaction</a><br/>
+<a href="https://github.com/johnwang7273/Demo/wiki/Producer-Topic-Consumer-overiew">Producer-Topic-Consumer-overiew</a><br/>  
+
 ## Install/Deploy Kafka within a docker - a simple demo
 Run command "docker-compose up" with provided docker-compose.yml
 You should see screen:

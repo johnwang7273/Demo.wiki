@@ -1,4 +1,4 @@
-## Install/Deploy Kafka within a docker
+## Install/Deploy Kafka within a docker - a simple demo
 Run command "docker-compose up" with provided docker-compose.yml
 You should see screen:
 ![kafaka-zooker-up.png](https://github.com/johnwang7273/Demo/blob/master/kafaka-zooker-up.png)

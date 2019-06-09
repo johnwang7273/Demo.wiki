@@ -26,6 +26,10 @@ services:
       KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
 ~~~~
 
+## Deployed kafka runtime image layers
+Below diagram shows the image layers structure
+![](https://github.com/johnwang7273/Demo/blob/master/image-layers.png)
+
 After deploy, we will have a basic kafka broker runtime like this:
 
 ### **Note:** 
